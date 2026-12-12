@@ -104,6 +104,7 @@ a{color:inherit}
 @keyframes panelin{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
 .panel .sec{max-width:1160px;margin:0 auto;padding:clamp(36px,7vh,72px) clamp(22px,4vw,56px);border-radius:12px;overflow:hidden;-webkit-backdrop-filter:blur(40px) saturate(.85);backdrop-filter:blur(40px) saturate(.85);background:linear-gradient(90deg,rgba(255,255,255,.022) 0,rgba(255,255,255,.072) 20px,rgba(255,255,255,0) 58px),linear-gradient(270deg,rgba(255,255,255,.02) 0,rgba(255,255,255,.05) 20px,rgba(255,255,255,0) 58px),linear-gradient(180deg,rgba(34,14,0,.34) 0%,rgba(70,34,0,.30) 52%,rgba(160,120,48,.55) 100%);box-shadow:inset 1px 0 0 rgba(255,255,255,.145),inset -1px 0 0 rgba(255,255,255,.125),inset 0 -1px 0 rgba(255,255,255,.17),inset 0 1px 0 rgba(255,255,255,.08),0 24px 60px rgba(0,0,0,.25)}
 .stage,.footer{transition:opacity .3s ease}
+body:has(.panel:target) .top{background:rgba(6,20,30,.92);-webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px);box-shadow:0 1px 0 var(--line)}
 body:has(.panel:target) .stage,body:has(.panel:target) .footer{opacity:0;pointer-events:none}
 .close{position:fixed;top:calc(var(--head) + 30px);right:var(--pad);z-index:31;font-size:14px;color:var(--text-muted);text-decoration:none;border:1px solid var(--line);border-radius:99px;padding:6px 14px;background:rgba(20,10,0,.35);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);transition:color .2s,border-color .2s}
 .close:hover{color:#fff;border-color:rgba(255,255,255,.4)}
@@ -298,7 +299,7 @@ html.js-enter .rule{transform:scaleX(0)}
       <a class="card" href="https://vaishak96.github.io/trine/" target="_blank" rel="noopener">
         <span class="tag">In progress</span>
         <h3>trine</h3>
-        <p>An LLM-powered personal agent for health, wealth and skills: it keeps track of your goals, notices patterns across all three, and nudges the next small step. Your data stays on your device.</p>
+        <p>A local-first personal agent for health, wealth and skills. Chat with it on any local or hosted model; it logs, remembers, sets reminders, drafts email and uses MCP tools, and asks before every write. Your data stays on your device.</p>
         <span class="go">Personal agent · local-first</span><span class="view">View project →</span>
       </a>
       <a class="card" href="https://vaishak96.github.io/pagetriage/" target="_blank" rel="noopener">
@@ -312,6 +313,12 @@ html.js-enter .rule{transform:scaleX(0)}
         <h3>unglyph</h3>
         <p>Turns the garbage text in legacy-font Indian PDFs back into real Unicode: Kannada (Nudi, Baraha), Hindi (Kruti Dev 010) and Tamil (Bamini). Converts only the runs set in a legacy font.</p>
         <span class="go">Python · CLI and library</span><span class="view">View project →</span>
+      </a>
+      <a class="card" href="https://github.com/vaishak96/nodpost" target="_blank" rel="noopener">
+        <span class="tag">New</span>
+        <h3>nodpost</h3>
+        <p>You nod, it posts. Drafts X and LinkedIn posts in your voice, checks each one for private names, unsupported claims, length and duplicates, and waits for your approval. You press Post yourself. Not a growth bot.</p>
+        <span class="go">Python · human-in-the-loop</span><span class="view">View code →</span>
       </a>
     </div>
   </div><a class="close" href="#">Close ✕</a></section>
