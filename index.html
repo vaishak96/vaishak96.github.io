@@ -90,6 +90,7 @@ a{color:inherit}
 .list a{display:flex;justify-content:space-between;align-items:baseline;gap:24px;padding:16px 0;text-decoration:none;font-size:16px;line-height:1.45;transition:opacity .2s}
 .list a:hover{opacity:.7}
 .list .meta{flex:none;font-size:13px;color:var(--text-muted)}
+.prs{margin-top:20px}.prstate{vertical-align:-3px;margin-left:6px;border-radius:3px}
 .entry h3{font-size:18px;font-weight:500}
 .entry .where{font-size:15px;color:var(--text-muted);margin-top:4px}
 .entry+.entry{margin-top:28px}
@@ -319,9 +320,15 @@ html.js-enter .rule{transform:scaleX(0)}
     <h2>Open source</h2>
     <div>
       <p class="lead">Fixes to the open-source tools I use, one real bug at a time.</p>
-      <p class="body muted">Merged pull requests are listed here as they land.</p>
+      <ul class="list prs">
+        <li><a href="https://github.com/rapidfuzz/RapidFuzz/pull/533"><span>Reject a negative limit in process.extract</span><span class="meta">RapidFuzz #533 <img class="prstate" src="https://img.shields.io/github/pulls/detail/state/rapidfuzz/RapidFuzz/533?label=&amp;style=flat-square" alt="status" height="16" loading="lazy"></span></a></li>
+        <li><a href="https://github.com/indic-transliteration/sanscript.js/pull/89"><span>Tamil: read shared letters as the first sound (க = ka, not gha)</span><span class="meta">sanscript.js #89 <img class="prstate" src="https://img.shields.io/github/pulls/detail/state/indic-transliteration/sanscript.js/89?label=&amp;style=flat-square" alt="status" height="16" loading="lazy"></span></a></li>
+        <li><a href="https://github.com/indic-transliteration/sanscript.js/pull/90"><span>Tamil superscripted: keep the voiced/aspirate digit before the ṛ mark</span><span class="meta">sanscript.js #90 <img class="prstate" src="https://img.shields.io/github/pulls/detail/state/indic-transliteration/sanscript.js/90?label=&amp;style=flat-square" alt="status" height="16" loading="lazy"></span></a></li>
+        <li><a href="https://github.com/indic-transliteration/sanscript.js/pull/91"><span>Run the shared test cases, and fix Gurmukhi addak</span><span class="meta">sanscript.js #91 <img class="prstate" src="https://img.shields.io/github/pulls/detail/state/indic-transliteration/sanscript.js/91?label=&amp;style=flat-square" alt="status" height="16" loading="lazy"></span></a></li>
+        <li><a href="https://github.com/indic-transliteration/indic_transliteration_py/pull/95"><span>Tamil: resolve shared letters to the first sound</span><span class="meta">indic_transliteration_py #95 <img class="prstate" src="https://img.shields.io/github/pulls/detail/state/indic-transliteration/indic_transliteration_py/95?label=&amp;style=flat-square" alt="status" height="16" loading="lazy"></span></a></li>
+      </ul>
       <div class="links">
-        <a href="https://github.com/search?q=author%3Avaishak96+is%3Apr+is%3Amerged&amp;type=pullrequests">Merged pull requests</a>
+        <a href="https://github.com/search?q=author%3Avaishak96+is%3Apr+-user%3Avaishak96&amp;type=pullrequests&amp;s=created&amp;o=desc">All pull requests on GitHub</a>
         <a href="https://github.com/vaishak96">GitHub profile</a>
       </div>
     </div>
