@@ -1,0 +1,211 @@
+{
+  "name": "Vaishak D A",
+  "headline": "Data engineer at USC Viterbi.",
+  "tagline": "Pipelines by day. Open source by night.",
+  "summary": "I build open-source AI tools: per-page PDF triage, and trine, a local-first personal agent for health, wealth and skills.",
+  "location": "Los Angeles, CA",
+  "about": [
+    "I'm a data engineer at USC Viterbi, building pipelines that think: agentic and cache-augmented RAG on Kafka, Flink, Spark and Airflow. After hours I build in the open: **pagetriage**, which tells you how to read every page of a PDF, and **trine**, a private, local-first agent for health, wealth and skills.",
+    "I studied Computer Science at USC, after IIT Goa and UVCE in Bangalore. I've taught Database Systems as a course producer, co-managed a business, and interned at Sabre. I work in Python, C, C++ and JavaScript, and I'm at home in the cloud.",
+    "Next: a full-time role with hard problems and a team that ships. Off-screen, it's cricket and a good movie. Ask me about either. 🏏🎬"
+  ],
+  "links": {
+    "github": "https://github.com/vaishak96",
+    "linkedin": "https://www.linkedin.com/in/vaishak-d-av/",
+    "medium": "https://medium.com/@vaishakda9000",
+    "email": ""
+  },
+  "experience": [
+    {
+      "title": "Data Engineer",
+      "org": "USC Viterbi School of Engineering",
+      "location": "Los Angeles",
+      "start": "Jul 2024",
+      "end": "present",
+      "bullets": [
+        "Data pipelines with agentic and cache-augmented RAG; stream and batch processing on Kafka, Flink and Spark; workflows on Airflow, monitored with Prometheus and Grafana."
+      ]
+    },
+    {
+      "title": "Course Producer, Database Systems",
+      "org": "USC",
+      "location": "",
+      "start": "Jan 2024",
+      "end": "May 2024",
+      "bullets": []
+    },
+    {
+      "title": "Co-manager",
+      "org": "Spurthi Enterprises",
+      "location": "Bangalore",
+      "start": "Aug 2019",
+      "end": "Jul 2021",
+      "bullets": []
+    },
+    {
+      "title": "Intern",
+      "org": "Sabre Corporation",
+      "location": "Bangalore",
+      "start": "Jan 2019",
+      "end": "Jul 2019",
+      "bullets": [
+        "Oracle 12c database security work and Selenium test automation."
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "MS, Computer Science",
+      "school": "University of Southern California",
+      "start": "2022",
+      "end": "2024"
+    },
+    {
+      "degree": "BE, Computer Engineering",
+      "school": "UVCE, Bangalore",
+      "start": "2015",
+      "end": "2019"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Skimstone",
+      "url": "https://skimstone.pages.dev",
+      "line": "A voice agent that calls a customer to confirm a flagged payment before the money leaves, in Hindi, Hinglish or English. It never asks for an OTP and hands real victims to a person.",
+      "tag": "Contributor",
+      "kind": "Voice agent",
+      "cta": "Visit site →"
+    },
+    {
+      "name": "Earlyman",
+      "url": "https://earlyman.tail27c668.ts.net",
+      "line": "Shows why AI coding agents fail and what they cost, per pull request, with a rule to stop the same mistake next time. Runs locally; prompts are never stored.",
+      "tag": "Contributor",
+      "kind": "Developer tool · in testing",
+      "cta": "Visit site →"
+    },
+    {
+      "name": "barnraise",
+      "url": "https://vaishak96.github.io/barnraise/",
+      "line": "Pools the computers on your network into one OpenAI-compatible endpoint for local models. The owner decides who uses it and how much; each machine chooses what it shares, and the pool suggests where to load a model that keeps people waiting.",
+      "tag": "New",
+      "kind": "Rust · local LLMs",
+      "cta": "View project →"
+    },
+    {
+      "name": "trine",
+      "url": "https://vaishak96.github.io/trine/",
+      "line": "A local-first personal agent for health, wealth and skills. Chat with it on any local or hosted model; it logs, remembers, sets reminders, drafts email and uses MCP tools, and asks before every write. Your data stays on your device.",
+      "tag": "In progress",
+      "kind": "Personal agent · local-first",
+      "cta": "View project →"
+    },
+    {
+      "name": "pagetriage",
+      "url": "https://vaishak96.github.io/pagetriage/",
+      "line": "Looks at every page of a PDF and says whether it is born-digital, scanned, mixed, or has a broken text layer, with the reason and the extractor to use.",
+      "tag": "In progress",
+      "kind": "Python · CLI and library",
+      "cta": "View project →"
+    },
+    {
+      "name": "unglyph",
+      "url": "https://vaishak96.github.io/unglyph/",
+      "line": "Turns the garbage text in legacy-font Indian PDFs back into real Unicode: Kannada (Nudi, Baraha), Hindi (Kruti Dev 010) and Tamil (Bamini). Converts only the runs set in a legacy font.",
+      "tag": "New",
+      "kind": "Python · CLI and library",
+      "cta": "View project →"
+    },
+    {
+      "name": "nodpost",
+      "url": "https://github.com/vaishak96/nodpost",
+      "line": "You nod, it posts. Drafts X and LinkedIn posts in your voice, checks each one for private names, unsupported claims, length and duplicates, and waits for your approval. You press Post yourself. Not a growth bot.",
+      "tag": "New",
+      "kind": "Python · human-in-the-loop",
+      "cta": "View code →"
+    }
+  ],
+  "oss": [
+    {
+      "repo": "joke2k/faker",
+      "label": "Faker",
+      "pr": "https://github.com/joke2k/faker/pull/2605",
+      "line": "Test data: Polish VAT IDs now carry a valid NIP check digit",
+      "status": "open"
+    },
+    {
+      "repo": "Unstructured-IO/unstructured",
+      "label": "unstructured",
+      "pr": "https://github.com/Unstructured-IO/unstructured/pull/4941",
+      "line": "Documents: let file-type detection fall through on a truncated or corrupt .doc, .xls, .ppt or .msg instead of crashing",
+      "status": "open"
+    },
+    {
+      "repo": "pipecat-ai/pipecat",
+      "label": "pipecat",
+      "pr": "https://github.com/pipecat-ai/pipecat/pull/7375",
+      "line": "Voice agents: read empty tool-call arguments as none in the Anthropic, Bedrock and Gemini adapters",
+      "status": "open"
+    },
+    {
+      "repo": "rapidfuzz/RapidFuzz",
+      "label": "RapidFuzz",
+      "pr": "https://github.com/rapidfuzz/RapidFuzz/pull/533",
+      "line": "Reject a negative limit in process.extract",
+      "status": "merged"
+    },
+    {
+      "repo": "indic-transliteration/sanscript.js",
+      "label": "sanscript.js",
+      "pr": "https://github.com/indic-transliteration/sanscript.js/pull/89",
+      "line": "Tamil: read shared letters as the first sound (க = ka, not gha)",
+      "status": "merged"
+    },
+    {
+      "repo": "indic-transliteration/sanscript.js",
+      "label": "sanscript.js",
+      "pr": "https://github.com/indic-transliteration/sanscript.js/pull/90",
+      "line": "Tamil superscripted: keep the voiced/aspirate digit before the ṛ mark",
+      "status": "merged"
+    },
+    {
+      "repo": "indic-transliteration/sanscript.js",
+      "label": "sanscript.js",
+      "pr": "https://github.com/indic-transliteration/sanscript.js/pull/91",
+      "line": "Run the shared test cases, and fix Gurmukhi addak",
+      "status": "merged"
+    },
+    {
+      "repo": "indic-transliteration/indic_transliteration_py",
+      "label": "indic_transliteration_py",
+      "pr": "https://github.com/indic-transliteration/indic_transliteration_py/pull/95",
+      "line": "Tamil: resolve shared letters to the first sound",
+      "status": "merged"
+    }
+  ],
+  "writing": [
+    { "title": "A personal agent that asks before every write", "url": "/blog/personal-agent-asks-before-every-write/", "where": "Blog" },
+    { "title": "Don't pay for OCR on pages that already have text", "url": "/blog/dont-ocr-pages-that-already-have-text/", "where": "Blog" },
+    { "title": "Why Indian government PDFs extract as garbage, and how glyph mapping fixes it", "url": "/blog/why-indian-government-pdfs-extract-as-garbage/", "where": "Blog" },
+    { "title": "A social media assistant that is deliberately not a growth bot", "url": "/blog/a-social-media-assistant-that-is-not-a-growth-bot/", "where": "Blog" },
+    { "title": "Analysing Massachusetts education data to drive future improvements", "url": "https://medium.com/@vaishakda9000/analysing-massachusetts-education-data-to-drive-future-improvements-229252d83a4b", "where": "Medium" },
+    { "title": "Evolving consumer trends in food delivery: an in-depth analysis of DoorDash", "url": "https://medium.com/@vaishakda9000/evolving-consumer-trends-in-food-delivery-an-in-depth-analysis-of-doordash-08c624f01c51", "where": "Medium" },
+    { "title": "HR attrition: exploring the key drivers of employee turnover", "url": "https://medium.com/@vaishakda9000/comprehensive-analysis-of-hr-attrition-exploring-key-drivers-of-employee-turnover-ae588c17fe58", "where": "Medium" },
+    { "title": "NBA data analytics: insights from the 2021–2022 season", "url": "https://medium.com/@vaishakda9000/a-comprehensive-exploration-of-nba-data-analytics-unveiling-insights-from-the-2021-2022-season-433ada80eb05", "where": "Medium" },
+    { "title": "Global development through the lens of World Bank data", "url": "https://medium.com/@vaishakda9000/analysing-global-development-through-the-lens-of-world-bank-data-a06c86ed7f1e", "where": "Medium" },
+    { "title": "Healthcare: using data analytics to improve hospital operations", "url": "https://medium.com/@vaishakda9000/transforming-healthcare-leveraging-data-analytics-to-optimize-hospital-operations-and-improve-1e614c9d5915", "where": "Medium" },
+    { "title": "The flotation process for iron ore extraction: insights and challenges", "url": "https://medium.com/@vaishakda9000/analysing-the-flotation-process-for-iron-ore-extraction-insights-and-challenges-1b02b12298c9", "where": "Medium" }
+  ],
+  "skills": [
+    "Python", "C", "C++", "JavaScript", "Cloud",
+    "Kafka", "Flink", "Spark", "Airflow", "Prometheus", "Grafana",
+    "Agentic RAG", "Cache-augmented RAG", "Oracle 12c", "Selenium"
+  ],
+  "site": {
+    "title": "Vaishak D A — Pipelines by day, open source by night",
+    "description": "Vaishak D A builds open-source document AI tools: per-page PDF triage, OCR scoring and table-extraction benchmarks.",
+    "footer_tagline": "Open-source tools for reading PDFs, scans and tables. Built in public, measured honestly.",
+    "oss_lead": "Fixes to the open-source tools I use, one real bug at a time.",
+    "contact_lead": "Working on documents, OCR or tables? I'd like to hear about it."
+  }
+}

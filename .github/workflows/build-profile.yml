@@ -1,0 +1,35 @@
+name: Build site from profile.json
+
+on:
+  push:
+    branches: [master]
+    paths: [profile.json, scripts/build.mjs, index.html]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-profile
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - run: node scripts/build.mjs
+      - name: Commit index.html if it changed
+        run: |
+          if git diff --quiet index.html; then
+            echo "index.html already matches profile.json"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add index.html
+          git commit -m "Rebuild index.html from profile.json"
+          git push
