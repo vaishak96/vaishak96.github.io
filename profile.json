@@ -1,11 +1,11 @@
 {
   "name": "Vaishak D A",
-  "headline": "Data engineer at USC Viterbi.",
+  "headline": "Data engineer at Cencora.",
   "tagline": "Pipelines by day. Open source by night.",
   "summary": "I build open-source AI tools: per-page PDF triage, and trine, a local-first personal agent for health, wealth and skills.",
   "location": "Los Angeles, CA",
   "about": [
-    "I'm a data engineer at USC Viterbi, building pipelines that think: agentic and cache-augmented RAG on Kafka, Flink, Spark and Airflow. After hours I build in the open: **pagetriage**, which tells you how to read every page of a PDF, and **trine**, a private, local-first agent for health, wealth and skills.",
+    "I'm a data engineer at Cencora, building pipelines that think: agentic and cache-augmented RAG on Kafka, Flink, Spark and Airflow. After hours I build in the open: **pagetriage**, which tells you how to read every page of a PDF, and **trine**, a private, local-first agent for health, wealth and skills.",
     "I studied Computer Science at USC, after IIT Goa and UVCE in Bangalore. I've taught Database Systems as a course producer, co-managed a business, and interned at Sabre. I work in Python, C, C++ and JavaScript, and I'm at home in the cloud.",
     "Next: a full-time role with hard problems and a team that ships. Off-screen, it's cricket and a good movie. Ask me about either. 🏏🎬"
   ],
@@ -18,7 +18,7 @@
   "experience": [
     {
       "title": "Data Engineer",
-      "org": "USC Viterbi School of Engineering",
+      "org": "Cencora",
       "location": "Los Angeles",
       "start": "Jul 2024",
       "end": "present",
