@@ -184,6 +184,7 @@
     }
   ],
   "writing": [
+    { "title": "Same Weights, Different Answers: Two-Objective Evaluation of Accuracy and Format Constraints in a Deployed Document Reader", "url": "https://robust-ai-2027.github.io/aaai27_workshop/", "where": "AAAI-27 workshop paper (MultiRobust), accepted" },
     { "title": "A personal agent that asks before every write", "url": "/blog/personal-agent-asks-before-every-write/", "where": "Blog" },
     { "title": "Don't pay for OCR on pages that already have text", "url": "/blog/dont-ocr-pages-that-already-have-text/", "where": "Blog" },
     { "title": "Why Indian government PDFs extract as garbage, and how glyph mapping fixes it", "url": "/blog/why-indian-government-pdfs-extract-as-garbage/", "where": "Blog" },
